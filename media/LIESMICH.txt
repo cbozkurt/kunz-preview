@@ -1,0 +1,45 @@
+BILD- UND VIDEO-SLOTS
+=====================
+Datei mit dem passenden Namen hier ablegen – die Website verwendet sie beim
+nächsten Build automatisch. Erlaubte Bildformate: .webp .jpg .jpeg .png
+
+VIDEOS (Slider Startseite)
+  earth-flyin.mp4          Folie 1: Anflug aus dem All auf den Hauptsitz
+  drone.mp4                Folie 2: Drohnenaufnahme der Firma
+  leistungen.mp4           Folie 3: Hintergrund zu "Installationen Kunz" (läuft in Schleife)
+
+FOTOS
+  slide-leistungen         Folie 3 im Slider (Querformat, mind. 1920 px breit; sonst legacy/pipes)
+  legacy/pipes             Kachel "Leistungen"
+  legacy/heatpump          Kachel "Referenzen"
+  legacy/building          Kachel "Über uns"
+  legacy/laptop            Kachel "Kontakt"
+  kunz-team-aerial         Luftbild mit KUNZ-Schriftzug: Karriere + Arbeitgeber-Bereich
+  team                     Teamfoto: Startseite "Warum Kunz" (und Über uns, falls team-group fehlt)
+  team-group               Gruppenfoto ganzes Team: Banner auf "Über uns"
+  team-office              Foto Sekretariat: Kontaktseite
+  vehicle                  Servicefahrzeug: Kachel "Service-Hotline" + Über uns
+
+  team-table               Team am Besprechungstisch: Seite "Referenzen" (sonst team)
+
+REFERENZEN – Projektbereiche (Querformat), sonst erscheint ein Icon
+  references/bath          Badsanierung
+  references/heatpump      Wärmepumpe
+  references/heating       Heizungstausch
+  references/ventilation   Wohnraumlüftung
+  references/solar         Solaranlage
+  references/treatment     Wasseraufbereitung
+
+PORTRÄTS (Über uns → Team), quadratisch, Gesicht mittig
+  portraits/anton-reisner
+  portraits/jacqueline-woehrer
+  portraits/ina-drmola
+  portraits/christine-kuehbauer
+  portraits/guenter-heissenberger
+  portraits/stefan-koegler
+  portraits/roman-pfisterer
+  portraits/peter-sordje
+  portraits/zef-balay
+
+Neues Video nicht abspielbar? Einmal ausführen:
+  node tools/faststart.mjs public/media/<datei>.mp4
